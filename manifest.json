@@ -1,0 +1,15 @@
+{
+  "name": "Sistema de Pesaje Pro",
+  "short_name": "PesajePro",
+  "start_url": "./calcmagkevo.html",
+  "display": "standalone",
+  "background_color": "#f0f2f0",
+  "theme_color": "#2d5a27",
+  "icons": [
+    {
+      "src": "icono.png",
+      "sizes": "1024x1024",
+      "type": "image/png"
+    }
+  ]
+}
